@@ -1,0 +1,1 @@
+export function Brand(){return <><img className="brand-symbol" src={`${import.meta.env.BASE_URL}chromaart.svg`} alt=""/><span className="brand-type"><strong>CHROMAART</strong><small>IDENTIDADE VISUAL</small></span></>}
